@@ -4,3 +4,8 @@
   --serif: Georgia,"Times New Roman",serif;
   --sans: system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;
 }
+
+/* Octopus — approved card typography direction, 07.12.2026. */
+:root {
+  --octopus-card-font: Georgia,"Times New Roman",serif;
+}
