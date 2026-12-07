@@ -41,3 +41,12 @@
     #46B6EF 100%
   );
 }
+
+/* Octopus — Brand Palette 07.12.2026 */
+:root {
+  --octopus-emerald: #043B2E;
+  --octopus-green: #0A8F4A;
+  --octopus-hover: #34C27A;
+  --octopus-cream: #F8F2E4;
+  --octopus-gold: #D4AF37;
+}
