@@ -599,3 +599,7 @@ As a result, a genuinely strong Luxury Product risks **losing visibility between
 From a GEO perspective, the hotel should therefore begin as early as possible to build **current, clearly attributable content that anchors the actual product, its Luxury quality and its concrete decision factors more strongly within the digital information landscape**.
 
 The objective is not to create a new reality for the hotel, but to ensure that AI systems understand the existing reality correctly — and are able to consider Waldorf Astoria Dubai Palm Jumeirah in the broader Luxury searches that are strategically relevant.
+
+## Statement of Research Independence
+
+This GEO analysis was conducted independently by Anna Trocka, on her own initiative and at her own expense. It was not commissioned by the company under review. Its publication does not imply any business relationship, engagement or endorsement by the company under review. The analysis is based on publicly available information and, where applicable, personal observations and research.
