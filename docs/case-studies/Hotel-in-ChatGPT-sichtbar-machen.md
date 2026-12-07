@@ -945,3 +945,7 @@ Der entscheidende nächste Test läuft weiter:
 > **Wird aus einer gezielt auffindbaren Information irgendwann eine Eigenschaft, die KI-Systeme selbstständig mit dem Precise Resort Bad Saarow verbinden – und kann diese Verbindung später in passenden Empfehlungssituationen relevant werden?**
 
 Genau diese Entwicklung wird im weiteren Verlauf des Feldversuchs beobachtet.
+
+## Hinweis zur Unabhängigkeit der Analyse
+
+Diese GEO-Analyse wurde unabhängig, auf eigene Initiative und auf eigene Kosten von Anna Trocka erstellt. Sie wurde nicht vom untersuchten Unternehmen beauftragt. Die Veröffentlichung stellt weder eine geschäftliche Zusammenarbeit noch eine Beauftragung oder Empfehlung durch das untersuchte Unternehmen dar. Die Analyse basiert auf öffentlich zugänglichen Informationen sowie gegebenenfalls auf eigenen Beobachtungen und Untersuchungen.
