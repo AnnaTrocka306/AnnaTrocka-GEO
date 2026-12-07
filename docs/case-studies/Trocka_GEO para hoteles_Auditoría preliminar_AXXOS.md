@@ -627,3 +627,7 @@ En el marco de la metodología GEO propia que he desarrollado, ofrezco dos modal
 **Modalidad de ejecución integral:** realización de los trabajos GEO, gestión de la implementación de la estrategia acordada y evaluación periódica de los resultados.
 
 **Mi objetivo es integrar la estrategia de marketing de la empresa, su presencia digital y las capacidades de la inteligencia artificial en un sistema coherente, orientado a atraer al público adecuado y aumentar las reservas directas.**
+
+## Declaración de independencia del análisis
+
+Este análisis GEO ha sido realizado de forma independiente por Anna Trocka, por iniciativa propia y a su propio coste. No ha sido encargado por la empresa analizada. Su publicación no implica ninguna relación comercial, encargo ni respaldo por parte de dicha empresa. El análisis se basa en información de acceso público y, cuando procede, en observaciones e investigaciones propias.
