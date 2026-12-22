@@ -293,3 +293,9 @@ body:has(.oh-site #plattform) .octo-float.oh-home-cta-gated:hover{transform:tran
   .oh-site .oh-discount-prices{gap:9px;}
 }
 @media(max-width:410px){.oh-site .oh-overview-website-rates{grid-template-columns:1fr;}}
+
+
+body:has(.os-passport-landing) .octo-float__label {
+  background: linear-gradient(180deg, #0b6044, #043B2E 65%);
+  color: #ffffff;
+}
