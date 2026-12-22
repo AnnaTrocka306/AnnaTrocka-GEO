@@ -299,3 +299,22 @@ body:has(.os-passport-landing) .octo-float__label {
   background: linear-gradient(180deg, #0b6044, #043B2E 65%);
   color: #ffffff;
 }
+
+
+body:has(.os-passport-landing) .octo-float {
+  width: clamp(267px, 25.5vw, 325.5px);
+}
+
+body:has(.os-passport-landing) .octo-float__label {
+  font-size: clamp(12.75px, 1.425vw, 16.5px);
+}
+
+@media (max-width: 740px) {
+  body:has(.os-passport-landing) .octo-float {
+    width: clamp(222px, 54vw, 261px);
+  }
+
+  body:has(.os-passport-landing) .octo-float__label {
+    font-size: clamp(11.4px, 3.225vw, 14.7px);
+  }
+}
