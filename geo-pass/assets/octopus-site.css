@@ -319,3 +319,10 @@ body:has(.os-passport-landing) .octo-float__label {
     font-size: clamp(11.4px, 3.225vw, 14.7px);
   }
 }
+
+@media (min-width: 741px) {
+  body:has(.masthead .logo[href$="/passport/"]) .octo-float__label {
+    background: linear-gradient(180deg, #0b6044, #043B2E 65%);
+    color: #ffffff;
+  }
+}
