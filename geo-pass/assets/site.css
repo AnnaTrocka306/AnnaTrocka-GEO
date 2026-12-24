@@ -178,3 +178,20 @@ box-shadow:0 3px 10px #24181033
 @media(max-width:360px){.octo-float{width:137px}.octo-float__label{font-size:6.7px}}
 body:has(.octo-float) .footer{padding-bottom:max(120px,calc(104px + env(safe-area-inset-bottom,0px)))}
 @media(prefers-reduced-motion:reduce){.octo-float{transition:none}}
+
+/* GEO Pass: customer-acquisition article submenu */
+.nav > .ca-nav{position:relative;min-width:0}
+.nav > .ca-nav > summary{list-style:none;cursor:pointer;font-size:.87rem;font-weight:700;padding:7px 0;border-bottom:2px solid transparent}
+.nav > .ca-nav > summary::-webkit-details-marker{display:none}
+.nav > .ca-nav > summary::after{content:"▾";display:inline-block;margin-left:.35em}
+.nav > .ca-nav[open] > summary::after{transform:rotate(180deg)}
+.nav > .ca-nav > summary:hover,.nav > .ca-nav[open] > summary,.nav > .ca-nav-current > summary{border-color:var(--accent)}
+.nav > .ca-nav > .ca-nav-list{position:absolute;z-index:20;top:100%;right:0;width:min(360px,calc(100vw - 34px));margin:4px 0 0;padding:8px 14px;list-style:none;background:var(--white,#fff);border:1px solid var(--line);border-radius:8px;box-shadow:0 6px 20px rgba(0,0,0,.12)}
+.nav > .ca-nav > .ca-nav-list li+li{border-top:1px solid var(--line)}
+.nav > .ca-nav > .ca-nav-list a{display:block;white-space:normal;overflow-wrap:anywhere}
+@media(max-width:740px){
+  .nav:has(> .ca-nav){position:relative}
+  .nav > .ca-nav{position:static}
+  .nav > .ca-nav > summary{font-size:.79rem}
+  .nav > .ca-nav > .ca-nav-list{left:0;right:0;width:100%}
+}
