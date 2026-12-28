@@ -308,6 +308,53 @@ Le pagine pubbliche esaminate delle altre aziende offrono esempi di una presenta
 
 La differenza, dunque, non consiste semplicemente nell'avere un sito web. Per l'acquirente conta quanto facilmente riesca a individuare e comprendere le informazioni pertinenti alla propria esigenza concreta.
 
+### 4.1. L'autorevolezza professionale come risorsa strategica per lo sviluppo digitale
+
+Nel confronto della presenza digitale dei produttori, merita particolare attenzione la posizione di Sauna Italia all'interno della comunità professionale italiana.
+
+Marco D’Angelantonio, alla guida dell'azienda, è presidente di FAPIB, l'Associazione Nazionale Produttori e Fornitori di Tecnologie per la Bellezza e il Benessere.
+
+Il confronto tra i risultati dello studio e l'elenco ufficiale degli associati ha evidenziato che:
+
+- 6 dei 9 produttori raccomandati da Google e Claude fanno parte di FAPIB.
+- Anche 3 dei 4 produttori raccomandati da ChatGPT per la produzione in Private Label fanno parte dell'associazione.
+
+La tabella riporta tutti i 19 associati presenti nella pagina ufficiale dell'associazione alla data della verifica (28.12.2026) e la loro presenza nelle raccomandazioni formulate nell'ambito dei test effettuati.
+
+| Associato FAPIB | Google | Claude | ChatGPT (Private Label) | Carica in FAPIB |
+|---|:---:|:---:|:---:|---|
+| Biotec Italia | Sì | — | Sì | Associato |
+| Cesare Quaranta | — | — | Sì | Associato |
+| Decomedical | — | Sì | Sì | Consiglio direttivo |
+| Panestetic | — | Sì | — | Vicepresidente |
+| EME | — | Sì | — | Associato |
+| Q Italy | Sì | Sì | — | Consiglio direttivo |
+| Selenia Italia | Sì | — | — | Associato |
+| Alfaparf Group / APG Tech | — | — | — | Vicepresidente |
+| Blushape | — | — | — | Associato |
+| DEA Project | — | — | — | Consiglio direttivo |
+| Elits Group | — | — | — | Consiglio direttivo |
+| Esthelogue | — | — | — | Consiglio direttivo |
+| Integree | — | — | — | Associato |
+| Mantis Italia | — | — | — | Associato |
+| Novavision | — | — | — | Probiviro |
+| Overline | — | — | — | Consiglio direttivo |
+| Unibell | — | — | — | Associato |
+| Vagheggi | — | — | — | Probiviro |
+| **Sauna Italia** | **—** | **—** | **—** | **Presidente** |
+
+Il simbolo «—» indica l'assenza di una raccomandazione nei test effettuati, non l'assenza dell'azienda da Internet. Elits Group, Overline e Vagheggi figurano nelle selezioni integrative dello studio, ma non nelle cinque risposte in questione.
+
+**Risultato: 7 dei 19 associati FAPIB sono stati raccomandati nell'ambito dei test effettuati.**
+
+Questi risultati sono particolarmente interessanti perché Sauna Italia, pur rivestendo un ruolo significativo nella comunità professionale, non è comparsa tra le raccomandazioni in nessuno dei test effettuati.
+
+Ciò consente di individuare un ulteriore potenziale di sviluppo per l'azienda: la sua autorevolezza professionale è già consolidata, ma non trova ancora un adeguato riscontro nello spazio digitale.
+
+**L'obiettivo, quindi, non è costruire da zero l'autorevolezza professionale, bensì valorizzare quella già acquisita, traducendola in visibilità digitale e nuove opportunità commerciali.**
+
+Fonti: [Associati FAPIB](https://fapib.it/associati/) · [Cariche sociali FAPIB](https://fapib.it/cariche-sociali/)
+
 ## 5. Implicazioni commerciali
 
 | Fase del processo decisionale | Che cosa accade in caso di insufficiente visibilità digitale | Possibile conseguenza per l'impresa |
